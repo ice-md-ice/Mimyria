@@ -12,3 +12,5 @@ publish.sh
 pyenv
 examples/data/
 src/mimyria/git_info.hpp
+test.py
+control.ini
